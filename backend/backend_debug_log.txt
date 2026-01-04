@@ -1,0 +1,129 @@
+RAW:
+### FILE: styles.css
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+main section {
+  background-color: #f7f7f7;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+main section h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+main section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+main section li {
+  margin-bottom: 10px;
+}
+
+main section li:last-child {
+  margin-bottom: 0;
+}
+
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  clear: both;
+}
+
+### FILE: index.js
+import React from 'react';
+import ReactDOM from 'react-dom';
+import App from './App';
+
+ReactDOM.render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
+  document.getElementById('root')
+);
+
+### FILE: App.js
+import React from 'react';
+import './styles.css';
+import Header from './Header';
+import Main from './Main';
+
+function App() {
+  return (
+    <div className="container">
+      <Header />
+      <Main />
+    </div>
+  );
+}
+
+export default App;
+
+function Header() {
+  return (
+    <header>
+      <h1>Hello Gym</h1>
+    </header>
+  );
+}
+
+function Main() {
+  return (
+    <main>
+      <section>
+        <h2>Welcome to our gym</h2>
+        <ul>
+          <li>Lockers available</li>
+          <li>Free weights and machines</li>
+          <li>Personal training options</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Our Services</h2>
+        <ul>
+          <li>Group fitness classes</li>
+          <li>One-on-one training</li>
+          <li>Personalized nutrition planning</li>
+        </ul>
+      </section>
+    </main>
+  );
+}
+

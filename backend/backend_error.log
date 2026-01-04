@@ -1,0 +1,37 @@
+Content:
+```json
+{
+  "files": [
+    {
+      "path": "index.html",
+      "content": "<!DOCTYPE html><html><head><title>Gym Web Page</title><link rel=\"stylesheet\" href=\"styles.css\"></head><body><header><h1>Gym Web Page</h1></header><main><section class=\"featured-workout\">Workout of the Month: <strong>Squats</strong></section><section class=\"gym-rules\">Gym Rules:<ol><li>Bring your own water bottle</li><li>Wear proper athletic shoes</li></ol></section><section class=\"gym-info\"><h2>About Us</h2><p>Gym Web Page is a fitness community dedicated to helping you reach your fitness goals.</p></section></main><script src=\"script.js\"></script></body></html>"
+    },
+    {
+      "path": "styles.css",
+      "content": "body { font-family: Arial, sans-serif; } .featured-workout { background-color: #ffccff; padding: 20px; border: 1px solid #ccc; } .gym-rules { padding: 20px; border: 1px solid #ccc; } .gym-info { padding: 20px; border: 1px solid #ccc; }"
+    },
+    {
+      "path": "script.js",
+      "content": "console.log('Gym Web Page is loading...');"
+    },
+    {
+      "path": "App.css",
+      "content": "body { font-family: Arial, sans-serif; }"
+    },
+    {
+      "path": "App.js",
+      "content": "import React from 'react';import './App.css';function App() { return <div className=\"App\"> <header className=\"App-header\"> <h1>Gym Web Page</h1> </header> </div>;}export default App;"
+    },
+    {
+      "path": "package.json",
+      "content": "{" + "\"name\": \"gym-web-page\", \"version\": \"1.0.0\", \"main\": \"index.js\", \"scripts\": {" + "\"start\": \"react-scripts start\", \"build\": \"react-scripts build\", \"test\": \"react-scripts test\"}" + "}"
+    }
+  ]
+}
+```
+
+Cleaned:
+uild\": \"react-scripts build\", \"test\": \"react-scripts test\"}" + "}"
+    }
+  ]
+}

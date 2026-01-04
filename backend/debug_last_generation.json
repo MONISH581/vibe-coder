@@ -1,0 +1,16 @@
+{
+  "files": {
+    "styles.css": {
+      "content": "body {\n  margin: 0;\n  padding: 0;\n  font-family: Arial, sans-serif;\n  background-color: #f0f0f0;\n}\n\n.container {\n  max-width: 1200px;\n  margin: auto;\n  padding: 20px;\n}\n\nheader {\n  background-color: #333;\n  color: #fff;\n  padding: 20px;\n  text-align: center;\n}\n\nheader h1 {\n  font-size: 36px;\n  margin-bottom: 10px;\n}\n\nmain {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  padding: 20px;\n}\n\nmain section {\n  background-color: #f7f7f7;\n  padding: 20px;\n  margin-bottom: 20px;\n  border: 1px solid #ddd;\n  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\n}\n\nmain section h2 {\n  font-size: 24px;\n  margin-bottom: 10px;\n}\n\nmain section ul {\n  list-style: none;\n  padding: 0;\n  margin: 0;\n}\n\nmain section li {\n  margin-bottom: 10px;\n}\n\nmain section li:last-child {\n  margin-bottom: 0;\n}\n\nfooter {\n  background-color: #333;\n  color: #fff;\n  padding: 10px;\n  text-align: center;\n  clear: both;\n}"
+    },
+    "index.js": {
+      "content": "import React from 'react';\nimport ReactDOM from 'react-dom';\nimport App from './App';\n\nReactDOM.render(\n  <React.StrictMode>\n    <App />\n  </React.StrictMode>,\n  document.getElementById('root')\n);"
+    },
+    "App.js": {
+      "content": "import React from 'react';\nimport './styles.css';\nimport Header from './Header';\nimport Main from './Main';\n\nfunction App() {\n  return (\n    <div className=\"container\">\n      \n      <Main />\n    </div>\n  );\n}\n\nexport default App;\n\nfunction Header() {\n  return (\n    \n      <h1>Hello Gym</h1>\n    \n  );\n}\n\nfunction Main() {\n  return (\n    <main>\n      <section>\n        <h2>Welcome to our gym</h2>\n        <ul>\n          <li>Lockers available</li>\n          <li>Free weights and machines</li>\n          <li>Personal training options</li>\n        </ul>\n      </section>\n      <section>\n        <h2>Our Services</h2>\n        <ul>\n          <li>Group fitness classes</li>\n          <li>One-on-one training</li>\n          <li>Personalized nutrition planning</li>\n        </ul>\n      </section>\n    </main>\n  );\n}"
+    },
+    "package.json": {
+      "content": "{\n  \"name\": \"vibe-project\",\n  \"version\": \"1.0.0\",\n  \"main\": \"index.js\",\n  \"dependencies\": {\n    \"react\": \"^18.3.1\",\n    \"react-dom\": \"^18.3.1\",\n    \"lucide-react\": \"^0.344.0\",\n    \"recharts\": \"^2.12.0\",\n    \"framer-motion\": \"^11.0.0\",\n    \"date-fns\": \"^3.0.0\",\n    \"react-router-dom\": \"^6.22.0\",\n    \"clsx\": \"^2.1.0\",\n    \"tailwind-merge\": \"^2.2.0\"\n  },\n  \"scripts\": {\n    \"start\": \"react-scripts start\",\n    \"build\": \"react-scripts build\",\n    \"test\": \"react-scripts test\",\n    \"eject\": \"react-scripts eject\"\n  }\n}"
+    }
+  }
+}
